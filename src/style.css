@@ -1,0 +1,58 @@
+body {
+  padding-left: 15px;
+  padding-right: 15px;
+  font-family: Roboto;
+  font-style: normal;
+  font-weight: 400;
+  color: white;
+  background-color: rgb(22, 21, 21);
+  overflow-x: hidden;
+}
+
+.notScrollable {
+  overflow: hidden;
+}
+
+.hidden {
+  position: absolute !important;
+  clip: rect(1px 1px 1px 1px);
+  /* clip: rect(1px 1px 1px 1px); */
+  overflow: hidden;
+}
+
+ul,
+h1,
+h2,
+p {
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  list-style: none;
+}
+
+.btn {
+  display: inline-block;
+  height: 36px;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 45px;
+  transition: 0.5s;
+  cursor: pointer;
+  width: 100px;
+  font-weight: 700;
+}
+.btn:hover {
+  background: #2e7de5;
+  box-shadow: 0 15px 20px rgba(46, 116, 229, 0.4);
+  color: rgb(202, 202, 26);
+  transform: translateY(-7px);
+}
+
+.btn:disabled {
+  background-color: gray;
+  cursor: auto;
+  color: black;
+  transform: none;
+}
